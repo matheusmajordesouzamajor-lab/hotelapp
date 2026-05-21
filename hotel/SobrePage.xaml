@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="hotel.SobrePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Sobre"
+    BackgroundColor="#1E1E1E">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+
+        <Label
+            Text="Sobre o Aplicativo"
+            FontSize="30"
+            FontAttributes="Bold"
+            TextColor="#54B6D6"
+            HorizontalOptions="Center"/>
+
+        <Frame
+            BackgroundColor="#E6C200"
+            CornerRadius="20"
+            Padding="20">
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label
+                    Text="Aplicativo de Hotel"
+                    FontSize="22"
+                    TextColor="White"/>
+
+                <Label
+                    Text="Criado por: Matheus major de souza"
+                    FontSize="18"
+                    TextColor="White"/>
+
+                <Label
+                    Text="Data de criação: 14/05/2026"
+                    FontSize="18"
+                    TextColor="White"/>
+
+                <Label
+                    Text="Projeto desenvolvido em .NET MAUI"
+                    FontSize="18"
+                    TextColor="White"/>
+
+            </VerticalStackLayout>
+
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>

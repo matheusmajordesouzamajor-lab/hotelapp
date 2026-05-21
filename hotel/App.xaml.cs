@@ -1,17 +1,11 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+﻿namespace hotel;
 
-namespace hotel
+public partial class App : Application
 {
-    public partial class App : Application
+    public App()
     {
-        public App()
-        {
-            InitializeComponent();
-        }
+        InitializeComponent();
 
-        protected override Window CreateWindow(IActivationState? activationState)
-        {
-            return new Window(new AppShell());
-        }
+        MainPage = new NavigationPage(new MainPage());
     }
 }

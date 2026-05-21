@@ -72,4 +72,8 @@ public partial class MainPage : ContentPage
 
         lblResultado.Text = $"Total: R$ {total:F2}";
     }
+    private async void Sobre_Clicked(object sender, EventArgs e)
+    {
+        await Navigation.PushAsync(new SobrePage());
+    }
 }
